@@ -1,17 +1,7 @@
-## Blxnk | Cybersecurity & Software Development  
+Tech Lead · Solutions Architect · DevOps · Full-Stack Developer
+Pretoria, South Africa · Zimbabwean
 
-### 🔍 About Me  
-Offensive security enthusiast with a focus on penetration testing, red teaming, and secure software development. Background in **algorithms, programming, and cybersecurity** with experience in **Delphi, C++, and AI development**. Passionate about ethical hacking, secure coding, and financial markets.  
+I build production AI systems by day and study computer science by night — occasionally in the wrong order.
+When I'm not in the weeds on architecture decisions or Azure pipelines, I'm working through my Microsoft certification stack, leading a homecell, or resetting my brain with Warzone.
 
-### 🛠️ Technical Focus  
-- **Penetration Testing** | Exploitation, Web App Security, Network Security  
-- **Secure Development** | AI-driven Applications, C++, Software Security  
-- **Financial Security** | Algorithmic Trading, Risk Analysis  
-
-### 📚 Current Learning  
-- Advanced **C++** for cybersecurity applications  
-- **Pentesting methodologies** (Web, Network, Cloud)  
-- **Forex & investment strategies** for financial growth  
-
-### 📫 Contact  
-📧 **Email:** jxstblv@gmail.com  
+ BSc Computer Science @ Eduvos
